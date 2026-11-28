@@ -1,0 +1,13 @@
+{
+  "name": "pulangkan-prototipe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototipe statis PulangKan untuk semifinal STACK 2026 (tanpa backend, data sintetis).",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "qr": "node scripts/buat-qr.mjs"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Daftarkan lansia — PulangKan</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body data-page="daftar">
+  <div class="proto-banner">PROTOTIPE — formulir ini tidak mengirim atau menyimpan data apa pun</div>
+  <main>
+    <p class="small"><a href="/">← Daftar layar</a></p>
+    <h1>Daftarkan lansia</h1>
+    <p class="muted">Kami hanya meminta data yang benar-benar dibutuhkan agar penemu bisa memberi tahu Anda.</p>
+
+    <form id="form-daftar" novalidate>
+      <label for="nickname">Nama panggilan</label>
+      <input type="text" id="nickname" value="Eyang Tini" maxlength="30" autocomplete="off" required>
+      <p class="hint">Hanya nama panggilan. Jangan isi nama lengkap. Nama ini satu-satunya yang terlihat oleh penemu.</p>
+
+      <label for="photo">Foto lansia <span class="label-tag label-plan">opsional di prototipe</span></label>
+      <input type="file" id="photo" accept="image/*">
+      <img id="photo-preview" class="photo-preview" alt="Pratinjau foto" hidden>
+      <p class="hint">Foto hanya dipakai untuk peringatan ke tetangga terverifikasi saat lansia dilaporkan hilang. Foto <strong>tidak pernah</strong> tampil di halaman penemu. Di prototipe ini, foto tidak diunggah ke mana pun.</p>
+
+      <fieldset>
+        <legend>Kontak darurat</legend>
+        <p class="hint">Saat tag dipindai, pesan dikirim ke semua kontak sekaligus. Nomor ini tidak pernah terlihat oleh penemu.</p>
+        <div id="contacts"></div>
+        <p id="nudge-second" class="status small" hidden>Sangat dianjurkan menambah kontak kedua, supaya pesan tidak terlewat bila kontak pertama sedang tidak bisa dihubungi.</p>
+        <button type="button" id="add-contact" class="btn btn-secondary">+ Tambah kontak darurat</button>
+        <p id="max-note" class="hint" hidden>Maksimal 3 kontak.</p>
+      </fieldset>
+
+      <template id="contact-template">
+        <div class="contact">
+          <p class="contact-title"><strong>Kontak</strong></p>
+          <label data-for="contact-name">Nama dan hubungan</label>
+          <input type="text" data-field="contact-name" placeholder="mis. Rina (anak)" maxlength="40" autocomplete="off">
+          <label data-for="contact-phone">Nomor WhatsApp</label>
+          <input type="tel" data-field="contact-phone" placeholder="0812-3456-7890" inputmode="tel" autocomplete="off">
+          <button type="button" class="remove-contact btn btn-inline btn-secondary">Hapus kontak ini</button>
+        </div>
+      </template>
+
+      <fieldset>
+        <legend>Persetujuan</legend>
+        <label class="check">
+          <input type="checkbox" id="consent-family">
+          <span>Saya, sebagai keluarga, setuju nama panggilan, foto, dan kontak darurat di atas disimpan oleh PulangKan hanya untuk membantu lansia kembali ke keluarga. Saya bisa menghapus profil ini kapan saja.</span>
+        </label>
+        <p class="hint"><strong>Persetujuan lansia</strong> (pilih salah satu):</p>
+        <label class="check">
+          <input type="radio" name="consent-elder" value="setuju">
+          <span>Lansia sudah dijelaskan dan menyetujui.</span>
+        </label>
+        <label class="check">
+          <input type="radio" name="consent-elder" value="diwakili">
+          <span>Lansia tidak mampu memberi persetujuan; keluarga yang mewakili.</span>
+        </label>
+        <details>
+          <summary>Apa yang disimpan dan siapa yang bisa melihatnya?</summary>
+          <ul class="small">
+            <li><strong>Penemu</strong> hanya melihat nama panggilan dan panduan singkat. Tidak ada foto, alamat, diagnosis, atau nama lengkap.</li>
+            <li><strong>Keluarga</strong> menerima pesan berisi waktu pemindaian dan, bila penemu setuju, lokasinya.</li>
+            <li><strong>Tetangga terverifikasi</strong> di RW yang sama melihat foto hanya selama laporan hilang aktif.</li>
+            <li>Catatan pemindaian dan lokasi penemu dihapus otomatis setelah 30 hari.</li>
+          </ul>
+        </details>
+      </fieldset>
+
+      <p id="form-error" class="error" role="alert" hidden></p>
+      <button type="submit" class="btn btn-big">Simpan dan minta verifikasi</button>
+    </form>
+
+    <section id="after-submit" hidden>
+      <div class="card status-ok">
+        <h2>Pendaftaran terkirim</h2>
+        <p>Profil akan aktif setelah diverifikasi pengurus RT/RW atau kader di wilayah Anda.</p>
+        <p class="small"><span class="label-tag label-sim">simulasi</span> Di prototipe, verifikasi dianggap langsung disetujui dan semua pendaftaran memakai profil contoh "<span data-nickname></span>".</p>
+      </div>
+      <a href="/tag" class="btn btn-big">Lanjut: buat tag QR</a>
+    </section>
+
+    <footer class="foot">Prototipe PulangKan · data sintetis</footer>
+  </main>
+</body>
+</html>

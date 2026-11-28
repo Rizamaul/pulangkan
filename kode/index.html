@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Masukkan kode tag — PulangKan</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body data-page="kode">
+  <div class="proto-banner">PROTOTIPE — hanya kode contoh yang dikenali</div>
+  <main>
+    <h1>Masukkan kode di tag</h1>
+    <p>Bila QR tidak bisa dipindai, ketik kode 8 karakter yang tercetak di tag.</p>
+
+    <form id="form-kode" novalidate>
+      <label for="kode">Kode tag</label>
+      <input type="text" id="kode" class="code-input" placeholder="XXXX-XXXX" maxlength="9" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text">
+      <p class="hint">Huruf besar atau kecil sama saja. Tanda hubung boleh diketik atau dilewati.</p>
+      <p id="kode-error" class="error" role="alert" hidden>Kode tidak dikenali. Periksa kembali kode di tag.</p>
+      <button type="submit" class="btn btn-big">Buka</button>
+    </form>
+
+    <div class="card small">
+      <p><span class="label-tag label-sim">prototipe</span> Kode contoh: <strong data-code></strong>. Di versi Final, jumlah percobaan dibatasi di server agar kode tidak bisa ditebak beruntun (belum dibangun).</p>
+    </div>
+
+    <footer class="foot">PulangKan · prototipe semifinal</footer>
+  </main>
+</body>
+</html>

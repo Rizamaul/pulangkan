@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>PulangKan — Prototipe</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body data-page="hub">
+  <div class="proto-banner">PROTOTIPE SEMIFINAL — data sintetis, tanpa backend, notifikasi disimulasikan</div>
+  <main>
+    <h1>PulangKan</h1>
+    <p>Jaringan komunitas untuk membantu lansia dengan demensia yang tersesat kembali ke keluarganya.</p>
+    <p class="muted">Halaman ini adalah daftar layar prototipe. Profil yang dipakai adalah profil contoh, "<span data-nickname></span>".</p>
+
+    <h2>Alur keluarga</h2>
+    <ul class="flow-list">
+      <li><a href="/daftar"><span class="flow-num">1</span>Pendaftaran dengan persetujuan <span class="label-tag label-sim">simulasi</span></a></li>
+      <li><a href="/tag"><span class="flow-num">2</span>Tag QR untuk dicetak <span class="label-tag label-ok">QR asli</span></a></li>
+    </ul>
+
+    <h2>Alur penemu</h2>
+    <ul class="flow-list">
+      <li><a data-finder-link href="#"><span class="flow-num">3</span>Halaman penemu (yang terbuka saat QR dipindai) <span class="label-tag label-ok">bisa dipindai</span></a></li>
+      <li><a href="/kode"><span class="flow-num">3b</span>Masukkan kode pendek (bila QR rusak) <span class="label-tag label-sim">simulasi</span></a></li>
+      <li><a href="/notifikasi"><span class="flow-num">4</span>Pesan yang diterima keluarga <span class="label-tag label-sim">simulasi</span></a></li>
+    </ul>
+
+    <h2>Belum dibangun</h2>
+    <ul class="flow-list">
+      <li><span class="flow-disabled"><span class="flow-num">5</span>Peringatan foto ke tetangga terverifikasi di RW <span class="label-tag label-plan">rencana</span></span></li>
+      <li><span class="flow-disabled">Dasbor verifikator RT/RW <span class="label-tag label-plan">rencana</span></span></li>
+      <li><span class="flow-disabled">Menonaktifkan tag, pembatasan notifikasi, pembatasan percobaan kode <span class="label-tag label-plan">rencana</span></span></li>
+    </ul>
+
+    <footer class="foot">Prototipe statis untuk STACK 2026. Tidak ada data yang dikirim atau disimpan di server.</footer>
+  </main>
+</body>
+</html>

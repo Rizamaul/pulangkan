@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Tag QR — PulangKan</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body data-page="tag">
+  <div class="proto-banner">PROTOTIPE — QR di halaman ini asli dan bisa dipindai; profilnya profil contoh</div>
+  <main>
+    <div class="no-print">
+      <p class="small"><a href="/">← Daftar layar</a></p>
+      <h1>Tag QR untuk <span data-nickname></span></h1>
+      <p class="muted">Cetak lalu pasang sebagai kartu di dompet/tas, stiker di gelang, atau di pakaian. Tag tidak memuat nama, alamat, atau nomor telepon.</p>
+      <p class="small"><span class="label-tag label-sim">prototipe</span> Semua pendaftaran memakai QR contoh yang sama.</p>
+    </div>
+
+    <div class="tag-sheet">
+      <div class="tag-card">
+        <img src="/assets/qr-demo.svg" alt="Kode QR PulangKan">
+        <div class="tag-text">
+          <strong>Saya mungkin tersesat.</strong>
+          Pindai untuk bantu saya pulang.
+          <br><br>
+          Tidak bisa memindai? Buka
+          <span class="tag-url"><span data-host>pulangkan.vercel.app</span>/kode</span>
+          lalu ketik:
+          <span class="tag-code" data-code></span>
+        </div>
+      </div>
+
+      <div class="tag-sticker">
+        <img src="/assets/qr-demo.svg" alt="Kode QR PulangKan (ukuran stiker)">
+        Saya mungkin tersesat.<br>Pindai untuk bantu saya pulang.
+        <span class="tag-code" data-code></span>
+      </div>
+    </div>
+
+    <div class="no-print">
+      <button type="button" id="print" class="btn btn-big">Cetak tag</button>
+      <button type="button" class="btn btn-secondary" disabled>Nonaktifkan tag &amp; buat yang baru (belum dibangun)</button>
+      <p class="hint">Di versi Final, tag yang hilang atau dicuri bisa dinonaktifkan; QR lama lalu menampilkan halaman umum tanpa informasi apa pun.</p>
+      <a data-finder-link href="#" class="btn btn-secondary">Coba buka halaman penemu</a>
+    </div>
+
+    <footer class="foot">Prototipe PulangKan · data sintetis</footer>
+  </main>
+</body>
+</html>

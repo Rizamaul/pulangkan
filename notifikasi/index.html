@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Pesan untuk keluarga (simulasi) — PulangKan</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body data-page="notifikasi">
+  <div class="proto-banner">SIMULASI — di versi Final pesan ini dikirim lewat WhatsApp/SMS</div>
+  <main>
+    <p class="small"><a href="/">← Daftar layar</a></p>
+    <h1>Pesan yang diterima keluarga</h1>
+    <p class="muted">Dikirim sekaligus ke semua kontak darurat (profil contoh: <span id="contact-count">2</span> kontak).</p>
+    <p id="no-scan" class="status small" hidden>Belum ada pemindaian di browser ini, jadi yang tampil adalah contoh pesan tanpa lokasi. Pindai QR atau buka halaman penemu, lalu tekan "Beri tahu keluarga".</p>
+
+    <div class="phone">
+      <div class="bubble">
+        <p><strong>PulangKan</strong></p>
+        <p>Tag milik <strong data-nickname></strong> baru saja dipindai oleh seseorang yang sedang menemaninya.</p>
+        <p>Waktu: <span id="msg-time"></span></p>
+        <p id="msg-loc" hidden>Lokasi penemu: <a id="msg-map" href="#" target="_blank" rel="noopener noreferrer">buka peta</a> (akurasi ±<span id="msg-acc"></span> m)</p>
+        <p id="msg-noloc" hidden>Penemu memilih tidak membagikan lokasi, atau lokasi tidak bisa diambil.</p>
+        <p class="small">Segera hubungi atau datangi lokasi. Bila lansia masih hilang, Anda bisa mengirim peringatan ke tetangga terverifikasi di RW Anda.</p>
+        <div class="bubble-time" id="msg-clock"></div>
+      </div>
+    </div>
+
+    <div class="card small">
+      <p><span class="label-tag label-plan">rencana</span> Belum dibangun: pengiriman lewat gateway WhatsApp/SMS, penggabungan pesan berulang (pembatasan notifikasi), dan tombol kirim peringatan ke tetangga.</p>
+    </div>
+
+    <footer class="foot">PulangKan · prototipe semifinal</footer>
+  </main>
+</body>
+</html>
