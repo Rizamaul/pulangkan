@@ -119,11 +119,10 @@ Next.js + Supabase (PostgreSQL dengan row-level security, Auth, Storage privat) 
 - Tautan peta di pesan simulasi mengarah ke OpenStreetMap (© kontributor OpenStreetMap).
 
 ## Pengungkapan penggunaan AI
-- **Claude (Anthropic)** dipakai untuk merancang arsitektur, menulis kode prototipe ini (HTML, CSS, JavaScript, skrip QR), membuat QR contoh, menjalankan uji otomatis, dan menulis README ini.
-- *[Diisi Riza: bagian mana yang ditinjau atau diubah tim, dan tool AI lain bila ada — lihat [PM→R-03] di `KOORDINASI.md`.]*
+The only AI tool used in this project is Claude (Anthropic). The static prototype code, the QR generation script, and the figures were generated with Claude under the direction of Riza Maulana, who defined the product requirements, reviewed the output, and deployed the prototype. Claude also assisted with searching and extracting the news cases used for validation and with drafting the proposal. The PulangKan product itself does not use AI.
 
 ## Kontribusi
-*[Diisi sesuai keputusan PM: kontribusi hingga 30 Nov ditulis apa adanya.]*
+Up to the semifinal submission (30 November 2026), all work was carried out by Riza Maulana (team leader): problem research, news case analysis, product design, directing and reviewing the AI-generated prototype, deployment, and the proposal. Raditya Rahmanda Putra, Khairul Hilmi Musywar, and Umran Zuhdy CH Bourlyn join from the development phase starting 7 December 2026.
 
 ## Versi
 - **v0.1.0 (28 Nov 2026):** prototipe statis semifinal, alur 1–4 + QR asli + kode pendek.
